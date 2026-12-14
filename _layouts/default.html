@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <header><a href="{{ '/' | relative_url }}">🌾 {{ site.title }}</a></header>
+  <main>{{ content }}</main>
+  <footer>이 글은 AI가 쓰고 사람이 검토했습니다. 금액·기간·사용 기준은 가까운 농업기술센터나 면사무소에 꼭 확인하세요.</footer>
+</body>
+</html>

@@ -1,0 +1,5 @@
+title: 쉬운 농업 이야기
+description: 농사에 도움이 되는 정보를 쉽고 편하게 전합니다.
+lang: ko
+timezone: Asia/Seoul
+exclude: [scripts, README.md, topics.txt, used_topics.txt]
